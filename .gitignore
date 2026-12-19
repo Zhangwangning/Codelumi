@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode build output and user state
+build/
+build-sim/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
+
+# Local signing material and secrets
+*.mobileprovision
+*.p12
+*.cer
+*.keystore
+*.p8
+*.pem
+.env
+
+# Local record exports
+真机记录备份-*.json
